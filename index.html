@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - The Grand Line Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="skull-logo">☠️</div>
+            <h1>Setting Sail...</h1>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p>Finding the One Piece of Code</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">
+            <span class="jolly-roger">🏴‍☠️</span>
+            <span>Dev Pirates</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="ocean-background">
+            <div class="waves"></div>
+            <div class="ships"></div>
+            <div class="islands"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="pirate-title">[Your Name]</h1>
+            <h2 class="bounty-title">Full Stack Developer</h2>
+            <p class="tagline">"Sailing the Digital Seas to Build Amazing Experiences"</p>
+            <div class="bounty-poster">
+                <div class="poster-frame">
+                    <div class="wanted-text">WANTED</div>
+                    <div class="developer-photo">
+                        <div class="photo-placeholder">👤</div>
+                    </div>
+                    <div class="bounty-amount">฿ [YOUR BOUNTY]</div>
+                    <div class="dead-or-alive">DEAD OR ALIVE</div>
+                </div>
+            </div>
+            <a href="#about" class="btn-explore">Explore My Journey</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>▼</span>
+            <p>Scroll to Navigate the Grand Line</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <h2 class="section-title">📜 My Story</h2>
+            <div class="about-content">
+                <div class="story-card">
+                    <div class="card-header">
+                        <h3>The Beginning of the Journey</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>Like Luffy setting sail from Foosha Village, my coding journey began with a dream. I'm a passionate developer from [Your Location], chasing the ultimate treasure of creating exceptional digital experiences.</p>
+                        <p>With [X] years of experience navigating through various technologies, I've assembled my own crew of skills and conquered numerous islands (projects) across the Grand Line of development.</p>
+                        <p>My devil fruit? The power to turn coffee into code! ☕💻</p>
+                    </div>
+                </div>
+                <div class="crew-members">
+                    <h3>My Crew Values</h3>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <div class="value-icon">⚔️</div>
+                            <h4>Determination</h4>
+                            <p>Never give up, never surrender</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">🤝</div>
+                            <h4>Teamwork</h4>
+                            <p>Nakama make the dream work</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">🗺️</div>
+                            <h4>Adventure</h4>
+                            <p>Exploring new technologies</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">💎</div>
+                            <h4>Quality</h4>
+                            <p>Crafting treasures, not just code</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <h2 class="section-title">⚡ My Arsenal</h2>
+            <p class="section-subtitle">Weapons in my developer toolkit</p>
+            
+            <div class="skills-showcase">
+                <div class="skill-category">
+                    <h3>🎯 Frontend Weapons</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="95">
+                            <div class="skill-name">HTML/CSS</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Haki Master</div>
+                        </div>
+                        <div class="skill-item" data-skill="90">
+                            <div class="skill-name">JavaScript</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Yonko Level</div>
+                        </div>
+                        <div class="skill-item" data-skill="85">
+                            <div class="skill-name">React/Vue</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Commander Rank</div>
+                        </div>
+                        <div class="skill-item" data-skill="80">
+                            <div class="skill-name">Three.js</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Devil Fruit User</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🔧 Backend Cannons</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="88">
+                            <div class="skill-name">Node.js</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Vice Admiral</div>
+                        </div>
+                        <div class="skill-item" data-skill="82">
+                            <div class="skill-name">Python</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Captain</div>
+                        </div>
+                        <div class="skill-item" data-skill="78">
+                            <div class="skill-name">Database</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Navigator</div>
+                        </div>
+                        <div class="skill-item" data-skill="75">
+                            <div class="skill-name">API Design</div>
+                            <div class="skill-bar">
+                                <div class="skill-fill"></div>
+                            </div>
+                            <div class="skill-level">Cartographer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🛠️ Tools & Equipment</h3>
+                    <div class="tools-grid">
+                        <div class="tool-item">Git</div>
+                        <div class="tool-item">Docker</div>
+                        <div class="tool-item">AWS</div>
+                        <div class="tool-item">Figma</div>
+                        <div class="tool-item">VS Code</div>
+                        <div class="tool-item">Linux</div>
+                        <div class="tool-item">Agile</div>
+                        <div class="tool-item">CI/CD</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <h2 class="section-title">🏴‍☠️ Conquered Territories</h2>
+            <p class="section-subtitle">Islands I've discovered and developed</p>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-island="1">
+                    <div class="project-image">
+                        <div class="image-placeholder">🏝️</div>
+                        <div class="project-overlay">
+                            <button class="view-btn">View Island</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>[Project Name 1]</h3>
+                        <p>Description of your amazing project. What problem did it solve? What technologies did you use?</p>
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-demo">Live Demo</a>
+                            <a href="#" class="btn-code">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-island="2">
+                    <div class="project-image">
+                        <div class="image-placeholder">🌋</div>
+                        <div class="project-overlay">
+                            <button class="view-btn">View Island</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>[Project Name 2]</h3>
+                        <p>Another incredible project showcasing your skills. Make it compelling!</p>
+                        <div class="tech-stack">
+                            <span>Vue.js</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-demo">Live Demo</a>
+                            <a href="#" class="btn-code">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-island="3">
+                    <div class="project-image">
+                        <div class="image-placeholder">⛰️</div>
+                        <div class="project-overlay">
+                            <button class="view-btn">View Island</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>[Project Name 3]</h3>
+                        <p>Your third masterpiece. Show the world what you've built!</p>
+                        <div class="tech-stack">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-demo">Live Demo</a>
+                            <a href="#" class="btn-code">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <h2 class="section-title">📬 Send a Den Den Mushi</h2>
+            <p class="section-subtitle">Join my crew or let's embark on an adventure together!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-details">
+                            <h4>Base of Operations</h4>
+                            <p>[Your Location]</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div class="info-details">
+                            <h4>Den Den Mushi</h4>
+                            <p>[your.email@example.com]</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🔗</div>
+                        <div class="info-details">
+                            <h4>Social Links</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link">GitHub</a>
+                                <a href="#" class="social-link">LinkedIn</a>
+                                <a href="#" class="social-link">Twitter</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message 📨</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="jolly-roger">🏴‍☠️</span>
+                <p>Dev Pirates © 2024</p>
+            </div>
+            <p class="footer-quote">"The wind of freedom blows through the code!"</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ship Animation Element -->
+    <div class="ship-animation">
+        <div class="ship">⛵</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
