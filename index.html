@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University of Chittagong — 3D Motion Emblem</title>
+  <meta name="description" content="An artistic 3D motion-graphics rendition of the University of Chittagong emblem — the rising sun, the Bay of Bengal and the hills of Hathazari, forged in gold and Chattogram blue." />
+  <meta name="theme-color" content="#050D1C" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%230E2C4E' stroke='%23F2C14E' stroke-width='4'/%3E%3Ccircle cx='32' cy='24' r='9' fill='%23F5C76A'/%3E%3Cpath d='M14 44q9-8 18 0t18 0' stroke='%2348A9E6' stroke-width='4' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Noto+Serif+Bengali:wght@600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/build/three.module.js",
+      "three/addons/": "./vendor/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <canvas id="stage" aria-label="Interactive 3D emblem of the University of Chittagong"></canvas>
+
+  <!-- ============ UI overlay ============ -->
+  <div id="ui" aria-hidden="true">
+
+    <header id="brand" class="ui-panel">
+      <div class="rule"></div>
+      <h1>University of Chittagong</h1>
+      <p class="bn" lang="bn">চট্টগ্রাম বিশ্ববিদ্যালয়</p>
+      <p class="sub">Est.&nbsp;1966 · Hathazari, Chattogram</p>
+      <p class="motto">Imagine · Lead · Change</p>
+    </header>
+
+    <div id="badge" class="ui-panel" title="Unofficial fan-made 3D artwork">3D Motion Emblem · Artistic Tribute</div>
+
+    <div id="skipHint" class="ui-panel">click anywhere to skip the intro</div>
+
+    <nav id="controlsBar" class="ui-panel" aria-label="Emblem controls">
+      <button id="btnReplay" type="button" title="Replay the intro sequence">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><polyline points="3 4 3 9 8 9"/></svg>
+        <span>Replay Intro</span>
+      </button>
+      <button id="btnRotate" type="button" title="Toggle automatic rotation" class="active">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M20.2 20.2c1.5-2 2.3-4.4 2.3-6.9A10 10 0 0 0 12 3.4"/><path d="M3.8 20.2c-1.5-2-2.3-4.4-2.3-6.9A10 10 0 0 1 12 3.4" transform="scale(-1,1) translate(-24,0)"/></svg>
+        <span>Auto&#8209;Rotate</span>
+      </button>
+      <button id="btnExplode" type="button" title="Explode the emblem into its symbolism">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/></svg>
+        <span>Exploded View</span>
+      </button>
+    </nav>
+
+    <div id="hint" class="ui-panel">Drag to orbit&ensp;·&ensp;Scroll to zoom&ensp;·&ensp;Hover the emblem</div>
+  </div>
+
+  <!-- ============ Hover tooltip ============ -->
+  <div id="tip" role="tooltip">
+    <div class="t"></div>
+    <div class="b" lang="bn"></div>
+    <div class="d"></div>
+  </div>
+
+  <!-- ============ Loader ============ -->
+  <div id="loader">
+    <div class="coinWrap">
+      <div class="coinRing"></div>
+      <span class="mono">CU</span>
+    </div>
+    <p class="lbn" lang="bn">চট্টগ্রাম বিশ্ববিদ্যালয়</p>
+    <p class="len">University of Chittagong · Est. 1966</p>
+    <div class="bar"><div class="fill" id="loadFill"></div></div>
+    <p class="status" id="loadStatus">Loading typefaces…</p>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
